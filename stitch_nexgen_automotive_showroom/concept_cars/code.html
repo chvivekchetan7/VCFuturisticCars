@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VIVEK | 2036 Concept Collection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;family=Hanken+Grotesk:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+            border: 0.5px solid rgba(255, 255, 255, 0.1);
+        }
+        .glow-cyan {
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.2);
+        }
+        .timeline-gradient {
+            background: linear-gradient(90deg, transparent 0%, rgba(0, 240, 255, 0.2) 50%, transparent 100%);
+        }
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050505;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3b494b;
+        }
+        .carbon-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 8px 8px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "outline": "#849495",
+                      "error-container": "#93000a",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "tertiary": "#f6f5f5",
+                      "outline-variant": "#3b494b",
+                      "on-tertiary-fixed-variant": "#464747",
+                      "surface-tint": "#00dbe9",
+                      "primary-container": "#00f0ff",
+                      "on-surface": "#e5e2e1",
+                      "surface-container-low": "#1c1b1b",
+                      "tertiary-container": "#d9d9d9",
+                      "surface-bright": "#3a3939",
+                      "surface-container-high": "#2a2a2a",
+                      "tertiary-fixed-dim": "#c6c6c6",
+                      "secondary-container": "#548dff",
+                      "on-primary-fixed": "#002022",
+                      "primary-fixed-dim": "#00dbe9",
+                      "on-error-container": "#ffdad6",
+                      "on-secondary-container": "#002760",
+                      "on-background": "#e5e2e1",
+                      "on-error": "#690005",
+                      "inverse-surface": "#e5e2e1",
+                      "on-primary-container": "#006970",
+                      "surface-variant": "#353534",
+                      "on-tertiary-container": "#5e5f5f",
+                      "on-secondary": "#002d6d",
+                      "surface-dim": "#131313",
+                      "secondary-fixed-dim": "#afc6ff",
+                      "background": "#131313",
+                      "on-secondary-fixed": "#001944",
+                      "inverse-primary": "#006970",
+                      "on-primary": "#00363a",
+                      "secondary": "#afc6ff",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-secondary-fixed-variant": "#00429a",
+                      "tertiary-fixed": "#e3e2e2",
+                      "on-surface-variant": "#b9cacb",
+                      "inverse-on-surface": "#313030",
+                      "error": "#ffb4ab",
+                      "on-primary-fixed-variant": "#004f54",
+                      "surface-container": "#201f1f",
+                      "surface": "#131313",
+                      "secondary-fixed": "#d9e2ff",
+                      "primary-fixed": "#7df4ff",
+                      "primary": "#dbfcff",
+                      "on-tertiary": "#2f3131",
+                      "surface-container-highest": "#353534"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "container-max-width": "1440px",
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["Sora"],
+                      "headline-lg": ["Sora"],
+                      "headline-md": ["Sora"],
+                      "display-lg": ["Sora"],
+                      "label-caps": ["JetBrains Mono"],
+                      "data-point": ["JetBrains Mono"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "body-md": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                      "data-point": ["20px", {"lineHeight": "24px", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[#050505] text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface/10 backdrop-blur-3xl border-b border-white/10">
+<div class="flex justify-between items-center px-6 md:px-margin-desktop h-12 max-w-container-max-width mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container cursor-pointer active:scale-95 duration-200">menu</span>
+<span class="font-headline-md text-headline-md tracking-tighter text-primary-container drop-shadow-[0_0_8px_rgba(0,240,255,0.6)]">VIVEK</span>
+</div>
+<div class="hidden md:flex gap-8">
+<a class="font-label-caps text-label-caps text-primary-container drop-shadow-[0_0_5px_rgba(0,240,255,0.8)] transition-all duration-300" href="../zenith_home/code.html">Showroom</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300" href="../zenith_home/code.html">Performance</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300" href="../zenith_home/code.html">Garage</a>
+</div>
+<div class="h-8 w-8 rounded-full bg-surface-variant flex items-center justify-center overflow-hidden border border-primary-container/30">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A close-up professional portrait of a tech-savvy executive with a neutral expression, set against a dark, blurred architectural background. The lighting is low-key with a subtle cyan rim light that matches the futuristic automotive UI theme. The person is wearing a sleek, dark charcoal minimalist turtleneck, embodying a high-end luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIHDmuRefTtnIB1ymKqP9H7yjXEkorZ5eBdnWXV93Knh-dBEpaNv8hMARK_PKEIfeOHcdOlObScITii87kHVVqx0Bz4uOImsrZlxCIqMjlLZu90YJfWg08nFi22Aj3Zn9u5H5yWfSeyQXrhG6QpZFmNxJZlzSOuDdBmrTPDwDgVQCIJ83FM5yKLJrbyCDjyeY_h29OGxR084k96_ZotjkP7YPI6okmANOX4FGo5BUV67uxgpBumdNQhOzdOKFMd6GlSGjo9DmTOGFx"/>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex flex-col justify-end pb-32 px-6 md:px-margin-desktop overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60 scale-105" data-alt="A side-profile shot of an ultra-modern concept car with sharp, aerodynamic lines and a seamless glass cockpit. The vehicle features glowing neon cyan light signatures along its chassis and wheels. It is parked in a dark, atmospheric hangar with polished concrete floors reflecting the car's luminescence. The overall mood is elite and visionary, using a palette of matte blacks and vibrant electric blues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj6YlbaX8FJAjFPPiNnES5YgjaW18r0ZytTBvhquDz1SUgleeNkJH_YKp-_Y5W71b9z3OtigdM7aa3Z9cSWPiX4KNz0fu9-ocpLbA4fEGcd7imS_Mqi3JXmlYebu_78fcslHZR1bEfXKSXDRB2DVMm_4aBL-tni7-Jq0Rk7oLoZqVvz8NcmhoRLZNdp9shx6K8EXM5JOUYmylpRc1FnqNvscJEySbVb2w75Gip_O5rABjOUMRu_uxIbg5bCw68WXCsSyaigXPa3F3t"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-[#050505] via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-4xl">
+<div class="inline-flex items-center gap-2 mb-6 border-l-2 border-primary-container px-3 py-1 bg-primary-container/5">
+<span class="font-label-caps text-label-caps text-primary-fixed tracking-widest uppercase">Premiere Collection 2036</span>
+</div>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary-container mb-4">THE SILENT ASCENT</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-8">Redefining high-performance luxury through solid-state propulsion and autonomous neural architecture. Welcome to the Vivek era.</p>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-3 border border-primary-container text-primary-container font-label-caps text-label-caps glow-cyan hover:bg-primary-container hover:text-on-primary-container transition-all duration-300">
+                    Explore Concepts
+                </button>
+<button class="px-8 py-3 border border-white/20 text-on-surface font-label-caps text-label-caps hover:border-white/40 transition-all duration-300">
+                    Join Waiting List
+                </button>
+</div>
+</div>
+</header>
+<!-- Interactive Brand Timeline -->
+<section class="py-24 px-6 md:px-margin-desktop bg-surface-container-lowest relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-[1px] timeline-gradient"></div>
+<div class="max-w-container-max-width mx-auto">
+<div class="mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">EVOLUTION</h2>
+<p class="font-label-caps text-label-caps text-outline tracking-widest">TATA &amp; RENAULT TO VIVEK ALLIANCE</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter relative">
+<div class="absolute top-1/2 left-0 w-full h-[1px] bg-outline-variant/30 hidden md:block -translate-y-1/2"></div>
+<!-- Timeline Items -->
+<div class="relative group cursor-pointer">
+<div class="mb-8 p-6 glass-panel rounded-lg hover:border-primary-container/50 transition-all duration-500">
+<div class="font-data-point text-data-point text-primary-container mb-2">2028</div>
+<h3 class="font-headline-md text-headline-md mb-2">Foundation</h3>
+<p class="text-on-surface-variant text-body-md">The strategic merger between Tata Motors and Renault high-performance divisions creates 'Nexus 1'.</p>
+</div>
+<div class="w-4 h-4 rounded-full bg-outline-variant absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 hidden md:block group-hover:bg-primary-container transition-colors shadow-[0_0_10px_rgba(0,240,255,0.4)]"></div>
+</div>
+<div class="relative group cursor-pointer md:mt-24">
+<div class="w-4 h-4 rounded-full bg-outline-variant absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 hidden md:block group-hover:bg-primary-container transition-colors shadow-[0_0_10px_rgba(0,240,255,0.4)]"></div>
+<div class="mt-8 p-6 glass-panel rounded-lg hover:border-primary-container/50 transition-all duration-500">
+<div class="font-data-point text-data-point text-primary-container mb-2">2031</div>
+<h3 class="font-headline-md text-headline-md mb-2">Solid State</h3>
+<p class="text-on-surface-variant text-body-md">Breakthrough in high-density battery arrays, enabling 2000km range on a single 5-minute charge.</p>
+</div>
+</div>
+<div class="relative group cursor-pointer">
+<div class="mb-8 p-6 glass-panel rounded-lg hover:border-primary-container/50 transition-all duration-500">
+<div class="font-data-point text-data-point text-primary-container mb-2">2034</div>
+<h3 class="font-headline-md text-headline-md mb-2">Vivek Genesis</h3>
+<p class="text-on-surface-variant text-body-md">The brand identity is finalized. Vivek becomes the sole label for ultra-luxury autonomous mobility.</p>
+</div>
+<div class="w-4 h-4 rounded-full bg-outline-variant absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 hidden md:block group-hover:bg-primary-container transition-colors shadow-[0_0_10px_rgba(0,240,255,0.4)]"></div>
+</div>
+<div class="relative group cursor-pointer md:mt-24">
+<div class="w-4 h-4 rounded-full bg-primary-container absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 hidden md:block glow-cyan scale-150"></div>
+<div class="mt-8 p-6 glass-panel border-primary-container/40 rounded-lg transition-all duration-500">
+<div class="font-data-point text-data-point text-primary-container mb-2">2036</div>
+<h3 class="font-headline-md text-headline-md mb-2">Era of Light</h3>
+<p class="text-on-surface-variant text-body-md">Global unveiling of the Vivek Concept Gallery. The future of travel is officially here.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Concept Gallery (Bento Grid) -->
+<section class="py-24 px-6 md:px-margin-desktop max-w-container-max-width mx-auto">
+<div class="mb-16 flex justify-between items-end">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">CONCEPTS</h2>
+<p class="font-label-caps text-label-caps text-outline tracking-widest">FUTURE ARCHIVE 01-04</p>
+</div>
+<div class="flex gap-4">
+<button class="p-2 border border-outline-variant hover:border-primary-container transition-colors"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="p-2 border border-outline-variant hover:border-primary-container transition-colors"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Concept 1: Large -->
+<div class="md:col-span-8 group relative aspect-video overflow-hidden rounded-lg bg-surface-container-high border border-white/5">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="An aggressive, wide-bodied supercar concept in matte silver with deep-set electric blue headlights. The car is depicted on a wet mountain road at night, with sharp neon reflections shimmering on its surfaces. The visual style is hyper-realistic and cinematic, emphasizing technical precision and aggressive aerodynamics in a 2035 futuristic setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsRW6YN52wf4cx1LI3sHzY_d06rmx3ygeDkeXRbQ7TFD68wQuqgE8L4xofDXnt8J-ess4PVJ_Z0_qewZjFMMLDLwYR13PWR-a-BK5KbdeDPkFEvfz-Lfv6wRtf0AHljJKmHmxNqBQuzrV3ewHxOWujeR7imsAqTLP-bPstOqvqIA0TFKlWSCnJ26L7YIjdULGrfQi_kvOzdJXt8AMqutxQFQro6oq3UQPHuhMoWodP4ui6ducaHsuA8wn3xgoKk3aMFaFz2QSlP7BH"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-8 flex justify-between items-end">
+<div>
+<span class="font-label-caps text-label-caps text-primary-container mb-2 block tracking-[0.2em]">GT-PHENOM</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-md text-on-surface">VELOCITY CORE V.2</h3>
+</div>
+<button class="px-6 py-2 glass-panel font-label-caps text-label-caps hover:bg-primary-container hover:text-on-primary-container transition-all">Notify Me</button>
+</div>
+</div>
+<!-- Concept 2: Tall -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-lg bg-surface-container-high border border-white/5">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" data-alt="A luxurious, monolithic autonomous shuttle with a full-glass exterior and a lounge-like interior visible through a tint. The vehicle is finished in a iridescent white that reflects deep purple and cyan tones. It sits in a minimalist urban plaza with glowing white pathways under a twilight sky, embodying a serene and high-end futuristic mobility lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQGr27tEHSxqE4HFaf_L-rEjegamlUoJNZVrilGWf7JvVM92pcfwVRITzhmATuc4k64TyhdhPJdUB1pCEckQ4CmzYdcxuopiZLQDG622TQx1XKk61NoBM2hyk7tYH0a1CyVt9jXC8igMRhQ-v_FIyTGs8BuxTtZnpj38wzB7pN_AkAek9kDonJ265lHBQH-dApFIq9nFL2kAHyNOMxK7Fx3OxlLgzw3f5nDIMuJQPKAAJUueCST8d0P7IPelbNtBFyIrKXVYDmcavJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-8">
+<span class="font-label-caps text-label-caps text-primary-container mb-2 block tracking-[0.2em]">LOUNGE-01</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">NEURAL HABITAT</h3>
+<button class="w-full py-2 border border-white/10 hover:border-primary-container font-label-caps text-label-caps transition-all">Join Archive</button>
+</div>
+</div>
+<!-- Concept 3: Standard -->
+<div class="md:col-span-4 group relative aspect-square overflow-hidden rounded-lg bg-surface-container-high border border-white/5">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="A futuristic off-road electric vehicle with massive, airless tires and an exposed carbon fiber frame. The body is matte black with vibrant orange light accents that glow in a dark, dusty desert environment at night. High-fidelity rendering highlights the complex textures of the carbon fiber and the rugged, functional design of a 2036 explorer vehicle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL1aH3hWgbmOcyDMk1tIATjmns1X6uBNYpNfBezpVLVB8q69StuBPsDMSV33Q7cH6hvmaR8FoJyBMf5Mv-5n_0Lk2F4_2K4Mu7RECwWz405LRnWUDWDjk_I8_eAdX4kKjLoRSpB9_UkkfVknrq6WOG9twnRURaf8uUBFHk8gLCTS2SDYI7F7qZizVbCQO1WdqdRWN-h6PjTnRt58FgTujd7pZglZWekE3GFqihZ8HpjNwMGsj1L8QXjAaYpOAvUvNo2s24O1XRXjoE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-6">
+<span class="font-label-caps text-label-caps text-primary-container mb-2 block tracking-[0.2em]">OR-EXPLORER</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">FRONTIER X</h3>
+</div>
+</div>
+<!-- Concept 4: Standard -->
+<div class="md:col-span-8 group relative aspect-[21/9] overflow-hidden rounded-lg bg-surface-container-high border border-white/5">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="An elegant, long-tail luxury coupe concept with a fluid, aerodynamic body that looks like liquid metal. The car's tail lights are a single, continuous line of bright cyan neon that wraps around the rear. The car is positioned on a glass floor in a futuristic showroom, reflecting the intricate light patterns from the ceiling. A premium, visionary aesthetic focusing on beauty and technological advancement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1TaY55nB6vFZ5G2z_HvaYxRd7Ns4PT5nlyqDTxm0rn5HOo8J8eiD-Nnl5bO_h8b6upXKUSZoF5yqENdzuJ0XUJOAXhgHd8Kc-EKqc7E5VkYCOHrrbkeZgzQgdz3k1WYHMsM6KkHhhlkb0ss4Uxob1FGy0Sv8LPESQeBpsyA0sDfZo48uNd2xxo_xE0Do1UydETqfQIonFC5My1netba32w5TLMy2BT8v4mK5wNNNVzQUlGiJzQTyvs2gHcPhV4121BGW6O2eaxyOu"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-8 flex justify-between items-center">
+<div>
+<span class="font-label-caps text-label-caps text-primary-container mb-2 block tracking-[0.2em]">ULTRA-LUX</span>
+<h3 class="font-headline-lg text-headline-md text-on-surface">VIVEK MONARCH</h3>
+</div>
+<button class="px-8 py-3 border border-primary-container text-primary-container font-label-caps text-label-caps glow-cyan transition-all">Notify Me</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Specs HUD -->
+<section class="py-24 carbon-pattern bg-[#080808] border-y border-white/5">
+<div class="max-w-container-max-width mx-auto px-6 md:px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="text-center">
+<div class="relative w-48 h-48 mx-auto mb-6">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-outline-variant" cx="96" cy="96" fill="transparent" r="80" stroke="currentColor" stroke-width="2"></circle>
+<circle class="text-primary-container drop-shadow-[0_0_8px_rgba(0,240,255,0.6)]" cx="96" cy="96" fill="transparent" r="80" stroke="currentColor" stroke-dasharray="502" stroke-dashoffset="100" stroke-width="4"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-display-lg text-headline-md text-primary-container">800</span>
+<span class="font-label-caps text-[10px] text-outline uppercase">kW Output</span>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Propulsion</h4>
+<p class="text-on-surface-variant text-body-md">Quad-motor vectoring with near-instant torque response.</p>
+</div>
+<div class="text-center">
+<div class="relative w-48 h-48 mx-auto mb-6">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-outline-variant" cx="96" cy="96" fill="transparent" r="80" stroke="currentColor" stroke-width="2"></circle>
+<circle class="text-primary-container drop-shadow-[0_0_8px_rgba(0,240,255,0.6)]" cx="96" cy="96" fill="transparent" r="80" stroke="currentColor" stroke-dasharray="502" stroke-dashoffset="50" stroke-width="4"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-display-lg text-headline-md text-primary-container">90%</span>
+<span class="font-label-caps text-[10px] text-outline uppercase">Efficiency</span>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Neural Link</h4>
+<p class="text-on-surface-variant text-body-md">Level 5 autonomous capability powered by Vivek Core AI.</p>
+</div>
+<div class="text-center">
+<div class="relative w-48 h-48 mx-auto mb-6">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-outline-variant" cx="96" cy="96" fill="transparent" r="80" stroke="currentColor" stroke-width="2"></circle>
+<circle class="text-primary-container drop-shadow-[0_0_8px_rgba(0,240,255,0.6)]" cx="96" cy="96" fill="transparent" r="80" stroke="currentColor" stroke-dasharray="502" stroke-dashoffset="450" stroke-width="4"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-display-lg text-headline-md text-primary-container">1.9</span>
+<span class="font-label-caps text-[10px] text-outline uppercase">0-100 km/h</span>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Performance</h4>
+<p class="text-on-surface-variant text-body-md">Hyper-performance acceleration with zero emissions.</p>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="pt-24 pb-48 px-6 md:px-margin-desktop bg-[#050505]">
+<div class="max-w-container-max-width mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-24">
+<div class="col-span-1 md:col-span-2">
+<span class="font-headline-md text-headline-md tracking-tighter text-primary-container drop-shadow-[0_0_8px_rgba(0,240,255,0.6)] mb-6 block">VIVEK</span>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mb-8">Engineering the future of mobility since the Alliance of 2028. We don't just build cars; we build the future.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 flex items-center justify-center rounded-full border border-white/10 hover:border-primary-container transition-colors" href="../zenith_home/code.html"><span class="material-symbols-outlined">public</span></a>
+<a class="w-10 h-10 flex items-center justify-center rounded-full border border-white/10 hover:border-primary-container transition-colors" href="../zenith_home/code.html"><span class="material-symbols-outlined">share</span></a>
+<a class="w-10 h-10 flex items-center justify-center rounded-full border border-white/10 hover:border-primary-container transition-colors" href="../zenith_home/code.html"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div>
+<h5 class="font-label-caps text-label-caps text-on-surface mb-6 uppercase tracking-widest">Navigation</h5>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="../zenith_home/code.html">Showroom</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="../zenith_home/code.html">History</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="../zenith_home/code.html">Technology</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="../zenith_home/code.html">Investors</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-caps text-label-caps text-on-surface mb-6 uppercase tracking-widest">Support</h5>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="../zenith_home/code.html">Concierge</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="../zenith_home/code.html">Privacy</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="../zenith_home/code.html">Contact</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="../zenith_home/code.html">Global Hubs</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="text-on-surface-variant text-body-md">© 2036 Vivek Automotive Conglomerate. All rights reserved.</span>
+<span class="font-label-caps text-label-caps text-outline">NEURAL LINK CONNECTED</span>
+</div>
+</div>
+</footer>
+<!-- Bottom Navigation Shell (Floating Glass Dock) -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md rounded-full bg-surface-dim/40 backdrop-blur-2xl border border-white/5 shadow-[0_10px_40px_rgba(0,0,0,0.5)] z-50 flex justify-around items-center py-3 px-6">
+<a class="flex flex-col items-center justify-center text-primary-container drop-shadow-[0_0_10px_rgba(0,240,255,0.5)] active:scale-90 duration-150 group" href="../zenith_home/code.html">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+<span class="font-label-caps text-[10px] tracking-tighter uppercase">Showroom</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline hover:bg-white/5 rounded-full transition-all active:scale-90 duration-150 p-2" href="../zenith_home/code.html">
+<span class="material-symbols-outlined mb-1">speed</span>
+<span class="font-label-caps text-[10px] tracking-tighter uppercase">Performance</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline hover:bg-white/5 rounded-full transition-all active:scale-90 duration-150 p-2" href="../zenith_home/code.html">
+<span class="material-symbols-outlined mb-1">precision_manufacturing</span>
+<span class="font-label-caps text-[10px] tracking-tighter uppercase">Garage</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline hover:bg-white/5 rounded-full transition-all active:scale-90 duration-150 p-2" href="../zenith_home/code.html">
+<span class="material-symbols-outlined mb-1">smart_toy</span>
+<span class="font-label-caps text-[10px] tracking-tighter uppercase">Assistant</span>
+</a>
+</div>
+<!-- Floating Action Button Contextual (Book Experience) -->
+<div class="fixed bottom-24 right-6 md:right-margin-desktop z-40">
+<button class="w-14 h-14 rounded-full bg-primary-container text-on-primary-container shadow-[0_0_20px_rgba(0,240,255,0.4)] flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 group">
+<span class="material-symbols-outlined group-hover:rotate-12 transition-transform">event_available</span>
+</button>
+</div>
+<script>
+        // Micro-interactions for HUD animation on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0.9';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'all 0.8s ease-out';
+            observer.observe(section);
+        });
+
+        // Parallax effect for hero image
+        window.addEventListener('scroll', () => {
+            const scroll = window.pageYOffset;
+            const heroImg = document.querySelector('header img');
+            if (heroImg) {
+                heroImg.style.transform = `scale(1.05) translateY(${scroll * 0.3}px)`;
+            }
+        });
+    </script>
+</body></html>

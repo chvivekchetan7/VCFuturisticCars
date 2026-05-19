@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VIVEK | Vehicle Comparison</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;family=Hanken+Grotsek:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#849495",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "tertiary": "#f6f5f5",
+                        "outline-variant": "#3b494b",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "surface-tint": "#00dbe9",
+                        "primary-container": "#00f0ff",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-low": "#1c1b1b",
+                        "tertiary-container": "#d9d9d9",
+                        "surface-bright": "#3a3939",
+                        "surface-container-high": "#2a2a2a",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "secondary-container": "#548dff",
+                        "on-primary-fixed": "#002022",
+                        "primary-fixed-dim": "#00dbe9",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-container": "#002760",
+                        "on-background": "#e5e2e1",
+                        "on-error": "#690005",
+                        "inverse-surface": "#e5e2e1",
+                        "on-primary-container": "#006970",
+                        "surface-variant": "#353534",
+                        "on-tertiary-container": "#5e5f5f",
+                        "on-secondary": "#002d6d",
+                        "surface-dim": "#131313",
+                        "secondary-fixed-dim": "#afc6ff",
+                        "background": "#131313",
+                        "on-secondary-fixed": "#001944",
+                        "inverse-primary": "#006970",
+                        "on-primary": "#00363a",
+                        "secondary": "#afc6ff",
+                        "surface-dim": "#131313",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary-fixed-variant": "#00429a",
+                        "tertiary-fixed": "#e3e2e2",
+                        "on-surface-variant": "#b9cacb",
+                        "inverse-on-surface": "#313030",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed-variant": "#004f54",
+                        "surface-container": "#201f1f",
+                        "surface": "#131313",
+                        "secondary-fixed": "#d9e2ff",
+                        "primary-fixed": "#7df4ff",
+                        "primary": "#dbfcff",
+                        "on-tertiary": "#2f3131",
+                        "surface-container-highest": "#353534"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "container-max-width": "1440px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Sora"],
+                        "headline-lg": ["Sora"],
+                        "headline-md": ["Sora"],
+                        "display-lg": ["Sora"],
+                        "label-caps": ["JetBrains Mono"],
+                        "data-point": ["JetBrains Mono"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "data-point": ["20px", {"lineHeight": "24px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(40px);
+            border: 0.5px solid rgba(255, 255, 255, 0.1);
+        }
+        .carbon-texture {
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 4px 4px;
+        }
+        .neon-glow-cyan {
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+        }
+        .text-glow-cyan {
+            text-shadow: 0 0 8px rgba(0, 240, 255, 0.6);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            background: #00f0ff;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.8);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface selection:bg-primary-container selection:text-on-primary-container min-h-screen font-body-md overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-surface/10 backdrop-blur-3xl border-b border-white/10 shadow-[0_0_15px_rgba(0,240,255,0.15)]">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-12 max-w-container-max-width mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container">menu</span>
+<span class="font-headline-md text-headline-md tracking-tighter text-primary-container drop-shadow-[0_0_8px_rgba(0,240,255,0.6)] uppercase">VIVEK</span>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="font-label-caps text-label-caps text-primary-container drop-shadow-[0_0_5px_rgba(0,240,255,0.8)] transition-all duration-300" href="../zenith_home/code.html">Showroom</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300" href="../zenith_home/code.html">Performance</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300" href="../zenith_home/code.html">Garage</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300" href="../zenith_home/code.html">Assistant</a>
+</nav>
+<div class="w-8 h-8 rounded-full bg-surface-variant border border-primary-container/30 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A high-end cinematic close-up portrait of a sophisticated male user in a dark, tech-focused environment. The lighting is low-key with subtle cyan rim light accents reflecting off his skin. He wears a dark, modern high-tech garment. The overall mood is elite and visionary, fitting a luxury automotive platform brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh3Er7dEJkpYjGq1ReRRSmohUC0ajUeSGsvRNr3kO8BgUXzwIpQ9zVcB53sF2OMgqETftf7tLIQGqAEnWkSD5nWxoWyeOVYqX5zE4ZKbXrP8EtSC-v-PrM49im-UltFdJIJur0_GEw_92R2TYAudaWKA_qRiB8a-it2XPDnyRLxTU-YCoqdJJuq7j6MUzom9Ogk8tdktkcFI68F_pk3lK_8uAmzlhvFd-RtohtY75WBpfH7qi74C_tnkzCnYz9B8LbztnfzKJ9b_FM"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Hero Section -->
+<section class="mb-16">
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-4 text-glow-cyan">Performance Benchmarking</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Compare the elite contenders of the next generation. Precision data driven by VIVEK Neural Logic.</p>
+</section>
+<!-- Interactive Comparison Stage -->
+<div class="relative w-full aspect-video md:aspect-[21/9] rounded-xl overflow-hidden glass-panel mb-12 group">
+<div class="absolute inset-0 flex">
+<!-- Vehicle A: Tata Curvv EV -->
+<div class="relative flex-1 overflow-hidden transition-all duration-75" id="vehicle-a-pane" style="width: 50%;">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A futuristic Tata Curvv EV in a sleek liquid-silver finish parked in a dark, minimalist carbon-fiber studio. The lighting is cinematic with sharp neon cyan highlights tracing the vehicle's aerodynamic curves. The floor is a reflective matte black surface with subtle atmospheric mist, creating an elite, high-performance atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlYCQnvIN0mI1dRAb6HqjxwBeNrLaj0svzx67z1yOHVZwAok6x2Sdq9163a_h9JJpsBoF-wlRq_h3iZDVBZaN4A0he29mxW7Xj_ese0ovqJsJbCJLrrhME9le1XV-Ed5aFATHUgrX9YzPRSxUUUtG2IfMb9x93w6Qss5AH5mXy-F4CKOZGx3iJPw79UtJT9VRoCGxin5r-CMvqfWSEwWNNLptR7C2PWHlHgjGktgqK3AQpeDeOmY0rM5TOfIOuqCtjSGgVmZe7_KxX"/>
+<div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<span class="inline-block px-3 py-1 bg-primary-container text-on-primary-container font-label-caps text-[10px] mb-2 rounded-sm">CONTENDER 01</span>
+<h2 class="font-headline-md text-headline-md text-white">Tata Curvv EV</h2>
+</div>
+</div>
+<!-- Vehicle B: Renault Scenic E-Tech -->
+<div class="relative flex-1 overflow-hidden transition-all duration-75" id="vehicle-b-pane">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A Renault Scenic E-Tech in a deep matte charcoal grey, positioned in a high-tech glass showroom at night. The surrounding architecture features glowing vertical light tubes in electric blue. The vehicle's lighting signature is prominent. The scene captures the futuristic luxury and technological superiority of 2035 automotive design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDbjEgYOThm0S66UPddotOSaseMimpo3_22lf_eWQyGHqlnKQ2alpnA1blxo4YlgVoKanI9j2_ihGDRAzAzNh3mFysYvwUF8ptDbyPZJII5MeWfTkkgFrhYHrSL4WtLJP6__wUhdBQ-M16fKSAu9-uv3QckeYI157OB4xMiUpDGTfn8D63722rO8EQu1gBcmjNrSTy-dBcdA0WpJmIZGF4iWHZ42KoDCT8GdxHBjGB7P98VJ8Gas0_E4HdcOumcD8OxHvnJhukis59"/>
+<div class="absolute inset-0 bg-gradient-to-l from-black/60 to-transparent"></div>
+<div class="absolute bottom-8 right-8 text-right">
+<span class="inline-block px-3 py-1 bg-secondary-container text-on-secondary-container font-label-caps text-[10px] mb-2 rounded-sm">CONTENDER 02</span>
+<h2 class="font-headline-md text-headline-md text-white">Renault Scenic E-Tech</h2>
+</div>
+</div>
+</div>
+<!-- Comparison Slider -->
+<div class="absolute inset-y-0 left-1/2 -translate-x-1/2 w-1 bg-primary-container/50 pointer-events-none z-10">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 bg-surface-dim border-2 border-primary-container rounded-full flex items-center justify-center neon-glow-cyan">
+<span class="material-symbols-outlined text-primary-container">unfold_more</span>
+</div>
+</div>
+<input class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20" id="comp-slider" max="100" min="0" type="range" value="50"/>
+</div>
+<!-- Spec Breakdown Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Power & Acceleration -->
+<div class="glass-panel p-8 rounded-xl carbon-texture border-l-4 border-primary-container">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary-container">speed</span>
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase">Kinetics &amp; Power</h3>
+</div>
+<div class="space-y-8">
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-body-md text-on-surface">Tata Curvv EV</span>
+<span class="font-data-point text-data-point text-primary-container">167 HP</span>
+</div>
+<div class="h-1 bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-primary-container shadow-[0_0_10px_rgba(0,240,255,0.8)]" style="width: 65%;"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-body-md text-on-surface">Renault Scenic</span>
+<span class="font-data-point text-data-point text-secondary">220 HP</span>
+</div>
+<div class="h-1 bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-secondary shadow-[0_0_10px_rgba(175,198,255,0.8)]" style="width: 85%;"></div>
+</div>
+</div>
+<div class="pt-4 border-t border-white/5">
+<p class="font-label-caps text-[10px] text-outline mb-1">0-100 KM/H DELTA</p>
+<p class="font-headline-md text-headline-md text-glow-cyan">1.2s <span class="text-body-md font-normal text-on-surface-variant ml-2">Advantage Scenic</span></p>
+</div>
+</div>
+</div>
+<!-- AI Features & HUD -->
+<div class="glass-panel p-8 rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary-container">neurology</span>
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase">Neural Intelligence</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-fixed text-sm mt-1">check_circle</span>
+<p class="font-body-md text-on-surface"><span class="text-primary-fixed font-bold">Curvv:</span> Level 2+ ADAS, 360° LiDAR Mapping</p>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1">check_circle</span>
+<p class="font-body-md text-on-surface"><span class="text-secondary font-bold">Scenic:</span> Google Automotive OS, AI Fatigue Assist</p>
+</li>
+</ul>
+</div>
+<div class="mt-8 relative aspect-square w-full max-w-[200px] mx-auto">
+<!-- HUD Gauge Visual -->
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle class="text-white/5" cx="50" cy="50" fill="none" r="45" stroke="currentColor" stroke-width="2"></circle>
+<circle class="drop-shadow-[0_0_5px_rgba(0,240,255,0.8)]" cx="50" cy="50" fill="none" r="45" stroke="#00f0ff" stroke-dasharray="283" stroke-dashoffset="70" stroke-width="4"></circle>
+<circle class="text-white/5" cx="50" cy="50" fill="none" r="35" stroke="currentColor" stroke-width="2"></circle>
+<circle class="drop-shadow-[0_0_5px_rgba(175,198,255,0.8)]" cx="50" cy="50" fill="none" r="35" stroke="#afc6ff" stroke-dasharray="220" stroke-dashoffset="40" stroke-width="4"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-label-caps text-[10px] text-outline">COGNITION</span>
+<span class="font-data-point text-data-point text-white">98%</span>
+</div>
+</div>
+</div>
+<!-- Range & Sustainability -->
+<div class="glass-panel p-8 rounded-xl flex flex-col border-r-4 border-secondary">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-secondary">eco</span>
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase">Endurance Flux</h3>
+</div>
+<div class="flex-1 flex flex-col justify-center gap-8">
+<div class="relative">
+<p class="font-label-caps text-[10px] text-outline mb-2">CURVV EV RANGE (EST.)</p>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-[48px] leading-none text-white">502</span>
+<span class="font-body-md text-on-surface-variant uppercase">KM</span>
+</div>
+</div>
+<div class="relative">
+<p class="font-label-caps text-[10px] text-outline mb-2">SCENIC E-TECH RANGE (WLTP)</p>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-[48px] leading-none text-secondary">620</span>
+<span class="font-body-md text-on-surface-variant uppercase">KM</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 py-4 border border-white/10 hover:border-primary-container hover:text-primary-container transition-all font-label-caps text-label-caps group">
+                    SIMULATE ROUTE
+                    <span class="material-symbols-outlined text-xs ml-2 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Safety Matrix Section -->
+<section class="mt-24">
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="font-label-caps text-label-caps text-primary-container mb-2 block">SAFETY PROTOCOLS</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg">Impact Resistance</h2>
+</div>
+<div class="hidden md:flex gap-4">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 bg-primary-container rounded-full"></div>
+<span class="font-label-caps text-[10px] text-on-surface-variant">TATA</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 bg-secondary rounded-full"></div>
+<span class="font-label-caps text-[10px] text-on-surface-variant">RENAULT</span>
+</div>
+</div>
+</div>
+<div class="glass-panel overflow-hidden rounded-xl">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-white/10 bg-white/5">
+<th class="p-6 font-label-caps text-label-caps text-outline uppercase">Metric</th>
+<th class="p-6 font-label-caps text-label-caps text-primary-container uppercase">Tata Curvv EV</th>
+<th class="p-6 font-label-caps text-label-caps text-secondary uppercase">Renault Scenic</th>
+</tr>
+</thead>
+<tbody class="font-body-md">
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+<td class="p-6 text-on-surface-variant">NCAP Rating</td>
+<td class="p-6 text-white font-bold">5 Stars (G-NCAP)</td>
+<td class="p-6 text-white font-bold">5 Stars (Euro-NCAP)</td>
+</tr>
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+<td class="p-6 text-on-surface-variant">Active Braking</td>
+<td class="p-6 text-white">Full Emergency Assist</td>
+<td class="p-6 text-white">Contextual Adaptive</td>
+</tr>
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+<td class="p-6 text-on-surface-variant">Airbag Matrix</td>
+<td class="p-6 text-white">6 Standard</td>
+<td class="p-6 text-white">7 Standard + Center</td>
+</tr>
+<tr class="hover:bg-white/5 transition-colors">
+<td class="p-6 text-on-surface-variant">Structural Core</td>
+<td class="p-6 text-white">High Strength Steel</td>
+<td class="p-6 text-white">Reinforced Aluminum</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Vehicle Selection Chips -->
+<section class="mt-24">
+<h3 class="font-headline-md text-headline-md mb-8">Compare Others</h3>
+<div class="flex gap-4 overflow-x-auto pb-4 hide-scrollbar">
+<button class="flex-none flex items-center gap-4 p-4 glass-panel rounded-lg hover:border-primary-container transition-all group">
+<div class="w-16 h-12 bg-surface-variant rounded-md overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A side view of a futuristic electric sports sedan in a studio environment. The vehicle is white with deep black glass and neon cyan LED light strips along the bodywork. High-end carbon fiber wheels are visible. The aesthetic is clean, modern, and high-performance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpNnpLAAuAU45ujoErum2ANSPmVGTAQ3iqYMPt6NYC733bmNs6EVDnk0sfci-Y8gr5pnNDkB34P_-oEpxhZlThs3u9i7oj9PAABg0yzVzSO7N2HrMdghfcU6ea3dTRtNDwztbeFOuFbsClSi4rbSNKgwHMObzJuT9QmVFJkSzCAzPxLWS5hF7vvuDBO6AulTrYcdm5c9U2XmS6q6rzPloHG-StpRR2NdsEhYgyIrvoahCDpYW29jeCYw609z8yHZ79GZRbdtrIleqf"/>
+</div>
+<div class="text-left">
+<p class="font-label-caps text-[10px] text-outline">VIVEK</p>
+<p class="font-body-md text-on-surface group-hover:text-primary-container transition-colors">Model X Flux</p>
+</div>
+</button>
+<button class="flex-none flex items-center gap-4 p-4 glass-panel rounded-lg hover:border-primary-container transition-all group border-primary-container/40">
+<div class="w-16 h-12 bg-surface-variant rounded-md overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A rugged but futuristic electric SUV in a matte desert sand finish, shown in a dark studio. The SUV features heavy-duty off-road tires and advanced lighting systems on the roof and front grille. The mood is adventurous and technologically superior." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmvV15nQjHCBrrUaFZENeuVSJuPqiMGi60aNn63RfW10RCQkgvg2-kDLe7XMC6B6-P_ZACFd8XUoc4b-sH7T2m4tALZdVnTVBdX4NzeKbwRGpS1ajIF_rbnsFGK3QH_kcW2PP-pdvGIucvnlZhZel0cw72D4n1BrKJ4XhxcGJcRZClqkKETrTay-hi35YsAf0eJydOWJVLjhwctprtoAfyPhuoyCOnPG0cLYEElWY4KOWCRahkSamZi0Rlaeflt8l6jm-nwxcPZhA7"/>
+</div>
+<div class="text-left">
+<p class="font-label-caps text-[10px] text-outline">VIVEK</p>
+<p class="font-body-md text-on-surface group-hover:text-primary-container transition-colors">Nomad Terrain</p>
+</div>
+</button>
+<button class="flex-none flex items-center gap-4 p-4 glass-panel rounded-lg hover:border-primary-container transition-all group">
+<div class="w-16 h-12 bg-surface-variant rounded-md overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A sleek electric coupe in a metallic midnight blue finish. The lighting emphasizes its sharp, aggressive aerodynamic lines. It is set in a dark minimalist space with a polished concrete floor that reflects the blue neon accents of the car." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzVZ3RF8zWHq0s0Dz8U_VOJ7U_w5C2eBQkncxngYJXb63p5oo-m-JqUHqB1soybuPSZowdBFjGpkqwU02Puy2Hh4a0GCvoKJEGphXv_Fy5xuhCCgKAFprqMk4jIx5pinBJ_LOU-O_sldCoOlep38ZQ4kJ7Vp9kSe3ia2m7puWeVykxZLWR0rdpa4HtTAJ05jzzZANVm3OClKOMmMLllnOsPSnYhizquh2MJy8sXV1WHPI741gkXDNyAs9e3tRG-YS-MC3b3ZaPmqHP"/>
+</div>
+<div class="text-left">
+<p class="font-label-caps text-[10px] text-outline">VIVEK</p>
+<p class="font-body-md text-on-surface group-hover:text-primary-container transition-colors">Spectral GT</p>
+</div>
+</button>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar Shell -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md rounded-full bg-surface-dim/40 backdrop-blur-2xl border border-white/5 shadow-[0_10px_40px_rgba(0,0,0,0.5)] z-50 flex justify-around items-center py-3 px-6">
+<a class="flex flex-col items-center justify-center text-primary-container drop-shadow-[0_0_10px_rgba(0,240,255,0.5)] active:scale-90 duration-150 group" href="../zenith_home/code.html">
+<span class="material-symbols-outlined">directions_car</span>
+<span class="font-label-caps text-[10px] uppercase">Showroom</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline hover:bg-white/5 rounded-full transition-all active:scale-90 duration-150 p-2 group" href="../zenith_home/code.html">
+<span class="material-symbols-outlined">speed</span>
+<span class="font-label-caps text-[10px] uppercase">Performance</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline hover:bg-white/5 rounded-full transition-all active:scale-90 duration-150 p-2 group" href="../zenith_home/code.html">
+<span class="material-symbols-outlined">precision_manufacturing</span>
+<span class="font-label-caps text-[10px] uppercase">Garage</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline hover:bg-white/5 rounded-full transition-all active:scale-90 duration-150 p-2 group" href="../zenith_home/code.html">
+<span class="material-symbols-outlined">smart_toy</span>
+<span class="font-label-caps text-[10px] uppercase">Assistant</span>
+</a>
+</nav>
+<script>
+        // Interactive Slider Logic
+        const slider = document.getElementById('comp-slider');
+        const paneA = document.getElementById('vehicle-a-pane');
+        const indicator = document.querySelector('.absolute.inset-y-0.left-1\/2');
+
+        slider.addEventListener('input', (e) => {
+            const val = e.target.value;
+            paneA.style.width = val + '%';
+            indicator.style.left = val + '%';
+        });
+
+        // Add subtle hover effect for glass panels
+        const panels = document.querySelectorAll('.glass-panel');
+        panels.forEach(panel => {
+            panel.addEventListener('mousemove', (e) => {
+                const rect = panel.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                panel.style.setProperty('--mouse-x', `${x}px`);
+                panel.style.setProperty('--mouse-y', `${y}px`);
+                panel.style.background = `radial-gradient(400px circle at ${x}px ${y}px, rgba(0, 240, 255, 0.05), transparent 40%)`;
+            });
+            panel.addEventListener('mouseleave', () => {
+                panel.style.background = 'rgba(255, 255, 255, 0.05)';
+            });
+        });
+    </script>
+</body></html>

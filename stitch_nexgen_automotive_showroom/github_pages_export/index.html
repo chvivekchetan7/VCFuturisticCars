@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivek Automotive | The Future is Now</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Persistent Navigation -->
+    <header class="glass-nav">
+        <div class="container">
+            <a href="#" class="logo text-neon" onclick="app.navigate('home')">VIVEK</a>
+            <nav>
+                <ul id="nav-links">
+                    <li><a href="#" onclick="app.navigate('home')" id="nav-home">Home</a></li>
+                    <li><a href="#" onclick="app.navigate('catalog', 'tata')" id="nav-tata">Tata Cars</a></li>
+                    <li><a href="#" onclick="app.navigate('catalog', 'renault')" id="nav-renault">Renault Cars</a></li>
+                    <li><a href="#" onclick="app.navigate('compare')" id="nav-compare">Compare Models</a></li>
+                    <li><a href="#" onclick="app.navigate('tech')" id="nav-tech">EV Technology</a></li>
+                    <li><a href="#" onclick="app.navigate('contact')" id="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+            <span class="material-symbols-outlined mobile-toggle" onclick="app.toggleMobileMenu()">menu</span>
+        </div>
+    </header>
+
+    <!-- SPA Root Container -->
+    <main id="app-root"></main>
+
+    <!-- Persistent Footer -->
+    <footer class="glass-nav">
+        <div class="container">
+            <p>&copy; 2035 Vivek Automotive Enterprise. All rights reserved.</p>
+            <p style="margin-top: 10px; color: var(--text-secondary);">Redefining electric mobility through the Tata-Renault alliance.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

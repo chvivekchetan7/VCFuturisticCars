@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>VIVEK | Home</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Hanken+Grotesk:wght@400;500&family=JetBrains+Mono:wght@500;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(40px); -webkit-backdrop-filter: blur(40px); border: 0.5px solid rgba(255, 255, 255, 0.1); }
+        .glass-card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(40px); border: 0.5px solid rgba(255, 255, 255, 0.1); position: relative; overflow: hidden; }
+        .glow-cyan { box-shadow: 0 0 15px rgba(0, 240, 255, 0.3); }
+        .text-glow { text-shadow: 0 0 8px rgba(0, 240, 255, 0.8); }
+        .carbon-pattern { background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.02) 1px, transparent 0); background-size: 4px 4px; }
+        body { background-color: #050505; color: #e5e2e1; font-family: 'Hanken Grotesk', sans-serif; min-height: max(884px, 100dvh); }
+        .scroll-indicator { width: 1px; height: 40px; background: linear-gradient(to bottom, #00dbe9, transparent); margin: 0 auto; animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { opacity: 0.2; transform: scaleY(0.8); } 50% { opacity: 1; transform: scaleY(1.2); } 100% { opacity: 0.2; transform: scaleY(0.8); } }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#dbfcff", "on-primary": "#00363a", "primary-container": "#00f0ff", "on-primary-container": "#006970",
+                        "secondary": "#afc6ff", "on-secondary": "#002d6d", "secondary-container": "#548dff", "on-secondary-container": "#002760",
+                        "background": "#131313", "on-background": "#e5e2e1", "surface": "#131313", "on-surface": "#e5e2e1",
+                        "surface-variant": "#353534", "on-surface-variant": "#b9cacb", "outline": "#849495", "surface-dim": "#131313"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["JetBrains Mono"], "headline-lg-mobile": ["Sora"], "display-lg": ["Sora"],
+                        "data-point": ["JetBrains Mono"], "headline-md": ["Sora"], "headline-lg": ["Sora"],
+                        "body-lg": ["Hanken Grotesk"], "body-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "data-point": ["20px", {"lineHeight": "24px", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface overflow-x-hidden carbon-pattern selection:bg-primary-container selection:text-on-primary-container">
+    <!-- TopAppBar -->
+    <header class="fixed top-0 w-full z-50 bg-surface/10 backdrop-blur-3xl border-b border-white/10 shadow-[0_0_15px_rgba(0,240,255,0.15)]">
+        <div class="flex justify-between items-center px-4 h-12 max-w-container-max-width mx-auto">
+            <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-primary-container cursor-pointer">menu</span>
+                <span class="font-headline-md text-headline-md tracking-tighter text-primary-container drop-shadow-[0_0_8px_rgba(0,240,255,0.6)]">VIVEK</span>
+            </div>
+            <div class="w-8 h-8 rounded-full border border-primary-container/30 overflow-hidden">
+                <img alt="Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0yjr8JXQjUVFaR2OGNepvIJz-qVjJmbjxdeZMIr-aLeHz7dmcTWAo557P2Jsn5kjjOgpmJ3U6-uAgimHB4Et1y87aC9Oz97FimWBUV_mCAHnNLADbWY2I3kAfVSFWg4_ME0GYzBYmc79Ej7xcml2zY1JcVuWXVuC2UjcKLhzI59XQJgA3Ho3hp_S6Dd-xVn24Rhd7ajtzCjfoD69Ftq238r2CfIEVpp5t3qYO9iItcUE-BEXeDvR5NX_Zx2h-YlCimdR7J73IF6yW"/>
+            </div>
+        </div>
+    </header>
+
+    <main class="pb-32">
+        <!-- Hero Section -->
+        <section class="relative h-[100dvh] min-h-[600px] flex flex-col justify-center items-center text-center px-4 overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img alt="Vivek Showroom" class="w-full h-full object-cover opacity-60" src="../assets/zenith_hero_bg.png"/>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/40 to-[#050505]/80"></div>
+            </div>
+            <div class="relative z-10 w-full max-w-md mx-auto pt-20">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-primary-container/30 bg-primary-container/10 mb-8">
+                    <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse shadow-[0_0_8px_rgba(0,240,255,1)]"></span>
+                    <span class="font-label-caps text-[10px] text-primary-container uppercase tracking-widest">THE 2035 COLLECTION</span>
+                </div>
+                <h1 class="font-display-lg text-6xl text-white mb-6 leading-tight">Drive the <br/><span class="text-white">Future</span></h1>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-10 max-w-[280px] mx-auto leading-relaxed">
+                    Explore premium Tata and Renault vehicles with AI-powered experiences. Precision engineering meets visionary design in every curve...
+                </p>
+                <div class="flex flex-col gap-4 w-full px-6">
+                    <a href="../renault_collection_1/code.html" class="w-full py-4 border border-primary-container text-primary-container font-label-caps text-label-caps uppercase tracking-widest hover:bg-primary-container/10 transition-all glow-cyan active:scale-95 text-center">
+                        EXPLORE CARS
+                    </a>
+                    <a href="../compare_vehicles/code.html" class="w-full py-4 border border-white/20 text-white font-label-caps text-label-caps uppercase tracking-widest hover:bg-white/10 transition-all active:scale-95 text-center">
+                        COMPARE MODELS
+                    </a>
+                </div>
+            </div>
+            <div class="absolute bottom-24 flex flex-col items-center gap-2 z-10">
+                <span class="font-label-caps text-[8px] text-outline tracking-widest">SCROLL</span>
+                <div class="scroll-indicator"></div>
+            </div>
+        </section>
+
+        <div class="max-w-md mx-auto px-4">
+            <!-- Precision Selection -->
+            <section class="py-16">
+                <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-white mb-4">Precision Selection</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                    The synergy of heritage and electrification from global leaders.
+                </p>
+                <div class="flex gap-6 mb-8 border-b border-white/10 pb-2">
+                    <button class="font-label-caps text-label-caps text-primary-container border-l-2 border-primary-container pl-2 tracking-widest">TATA MOTORS</button>
+                    <button class="font-label-caps text-label-caps text-outline hover:text-white transition-colors tracking-widest">RENAULT TECH</button>
+                </div>
+                
+                <div class="space-y-6">
+                    <a href="../tata_collection/code.html" class="block">
+                        <div class="glass-card rounded-xl p-6 relative group h-[200px] flex flex-col justify-end">
+                            <img alt="Tata EV Vision" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" src="../assets/tata_ev_vision.png"/>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent"></div>
+                            <div class="relative z-10">
+                                <span class="font-label-caps text-[10px] text-primary-container mb-2 block">HERITAGE REIMAGINED</span>
+                                <h3 class="font-headline-md text-headline-md text-white mb-2">TATA EV VISION</h3>
+                                <p class="font-body-md text-[14px] text-on-surface-variant leading-snug">Discover the pinnacle of Indian engineering, now fully electrified for the 2035 landscape.</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="../renault_collection_1/code.html" class="block">
+                        <div class="glass-card rounded-xl p-6 relative group h-[200px] flex flex-col justify-end">
+                            <img alt="Renault Alpine R+" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" src="../assets/renault_alpine_r.png"/>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent"></div>
+                            <div class="relative z-10">
+                                <span class="font-label-caps text-[10px] text-secondary-container mb-2 block">PERFORMANCE DNA</span>
+                                <h3 class="font-headline-md text-headline-md text-white mb-2">RENAULT ALPINE R+</h3>
+                                <p class="font-body-md text-[14px] text-on-surface-variant leading-snug">Experience French luxury through a lens of high-performance racing dynamics and AI control.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Vivek AI Assistant -->
+            <section class="py-16">
+                <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-white mb-4">Vivek AI Assistant</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-10">
+                    Your personal automotive concierge. Our neural-network powered assistant analyzes your driving patterns, lifestyle, and preferences to recommend the perfect vehicle from our Tata and Renault fleets.
+                </p>
+
+                <div class="space-y-4 mb-8">
+                    <div class="glass-card rounded-xl p-6 border-l-2 border-primary-container">
+                        <span class="material-symbols-outlined text-primary-container mb-4 text-3xl">psychology</span>
+                        <h4 class="font-label-caps text-label-caps text-white mb-2 tracking-widest">NEURAL MATCHING</h4>
+                        <p class="font-body-md text-[14px] text-on-surface-variant">Matches your personality to vehicle dynamics.</p>
+                    </div>
+                    <div class="glass-card rounded-xl p-6 border-l-2 border-primary-container">
+                        <span class="material-symbols-outlined text-primary-container mb-4 text-3xl">view_in_ar</span>
+                        <h4 class="font-label-caps text-label-caps text-white mb-2 tracking-widest">HOLOGRAPHIC PREVIEW</h4>
+                        <p class="font-body-md text-[14px] text-on-surface-variant">Project the vehicle in your actual driveway via AR.</p>
+                    </div>
+                </div>
+                
+                <button class="w-full py-4 bg-primary-container text-on-primary-container font-label-caps text-label-caps flex items-center justify-center gap-2 hover:bg-primary-container/90 transition-all shadow-[0_0_20px_rgba(0,240,255,0.4)] active:scale-95 rounded-sm">
+                    LAUNCH ASSISTANT <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </button>
+            </section>
+
+            <!-- AI Bot Icon Visualization -->
+            <section class="py-12 flex justify-center">
+                <div class="w-64 h-64 rounded-3xl border border-white/10 flex items-center justify-center relative bg-surface-container/30">
+                    <div class="absolute inset-4 rounded-2xl border border-dashed border-white/20"></div>
+                    <div class="absolute inset-8 rounded-xl border border-dashed border-white/10"></div>
+                    <span class="material-symbols-outlined text-7xl text-primary-container text-glow animate-pulse drop-shadow-[0_0_25px_rgba(0,240,255,0.8)]" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+                </div>
+            </section>
+
+            <!-- Stats -->
+            <section class="py-16 grid grid-cols-2 gap-y-12 gap-x-4">
+                <div class="flex flex-col items-center">
+                    <div class="relative w-32 h-32 flex items-center justify-center rounded-full border-[3px] border-surface-variant mb-4">
+                        <div class="absolute inset-[-3px] rounded-full border-[3px] border-primary-container border-t-transparent border-r-transparent rotate-45"></div>
+                        <span class="font-data-point text-data-point text-primary-container text-glow">89%</span>
+                    </div>
+                    <span class="font-label-caps text-[10px] text-outline tracking-widest">AI EFFICIENCY</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="relative w-32 h-32 flex items-center justify-center rounded-full border-[3px] border-surface-variant mb-4">
+                        <div class="absolute inset-[-3px] rounded-full border-[3px] border-primary-container border-t-transparent rotate-[-45deg]"></div>
+                        <span class="font-data-point text-data-point text-primary-container text-glow">740</span>
+                    </div>
+                    <span class="font-label-caps text-[10px] text-outline tracking-widest">RANGE (KM)</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="relative w-32 h-32 flex items-center justify-center rounded-full border-[3px] border-surface-variant mb-4">
+                        <div class="absolute inset-[-3px] rounded-full border-[3px] border-primary-container border-r-transparent border-b-transparent rotate-[135deg]"></div>
+                        <span class="font-data-point text-data-point text-primary-container text-glow">2.1s</span>
+                    </div>
+                    <span class="font-label-caps text-[10px] text-outline tracking-widest">0-100 KM/H</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="relative w-32 h-32 flex items-center justify-center rounded-full border-[3px] border-surface-variant mb-4">
+                        <div class="absolute inset-[-3px] rounded-full border-[3px] border-primary-container"></div>
+                        <span class="font-data-point text-data-point text-primary-container text-glow">Level 5</span>
+                    </div>
+                    <span class="font-label-caps text-[10px] text-outline tracking-widest">AUTONOMY</span>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- BottomNavBar -->
+    <nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[92%] max-w-md z-50">
+        <div class="bg-surface-dim/70 backdrop-blur-3xl rounded-full border border-white/10 shadow-[0_10px_40px_rgba(0,0,0,0.8)] flex justify-around items-center py-3 px-6">
+            <a href="../renault_collection_1/code.html" class="flex flex-col items-center justify-center text-primary-container drop-shadow-[0_0_10px_rgba(0,240,255,0.5)] cursor-pointer">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+                <span class="font-label-caps text-[8px] mt-1">Showroom</span>
+            </a>
+            <a href="../ev_technology/code.html" class="flex flex-col items-center justify-center text-outline hover:text-white transition-all cursor-pointer">
+                <span class="material-symbols-outlined">speed</span>
+                <span class="font-label-caps text-[8px] mt-1">Performance</span>
+            </a>
+            <a href="../compare_vehicles/code.html" class="flex flex-col items-center justify-center text-outline hover:text-white transition-all cursor-pointer">
+                <span class="material-symbols-outlined">precision_manufacturing</span>
+                <span class="font-label-caps text-[8px] mt-1">Garage</span>
+            </a>
+            <a href="../contact_zenith/code.html" class="flex flex-col items-center justify-center text-outline hover:text-white transition-all cursor-pointer">
+                <span class="material-symbols-outlined">smart_toy</span>
+                <span class="font-label-caps text-[8px] mt-1">Assistant</span>
+            </a>
+        </div>
+    </nav>
+</body>
+</html>

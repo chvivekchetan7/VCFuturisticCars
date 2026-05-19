@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VIVEK | EV Technology</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+            border: 0.5px solid rgba(255, 255, 255, 0.1);
+        }
+        .glow-cyan {
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+        }
+        .glow-cyan-strong {
+            box-shadow: 0 0 25px rgba(0, 240, 255, 0.6);
+        }
+        .text-glow {
+            text-shadow: 0 0 8px rgba(0, 240, 255, 0.8);
+        }
+        .carbon-texture {
+            background-image: linear-gradient(45deg, rgba(255,255,255,0.02) 25%, transparent 25%, transparent 50%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.02) 75%, transparent 75%, transparent);
+            background-size: 4px 4px;
+        }
+        @keyframes flow {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        .animate-flow {
+            animation: flow 2s linear infinite;
+        }
+        .conic-gauge {
+            background: conic-gradient(from 0deg, #00dbe9, #548dff, #00dbe9);
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#849495",
+                    "error-container": "#93000a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "tertiary": "#f6f5f5",
+                    "outline-variant": "#3b494b",
+                    "on-tertiary-fixed-variant": "#464747",
+                    "surface-tint": "#00dbe9",
+                    "primary-container": "#00f0ff",
+                    "on-surface": "#e5e2e1",
+                    "surface-container-low": "#1c1b1b",
+                    "tertiary-container": "#d9d9d9",
+                    "surface-bright": "#3a3939",
+                    "surface-container-high": "#2a2a2a",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "secondary-container": "#548dff",
+                    "on-primary-fixed": "#002022",
+                    "primary-fixed-dim": "#00dbe9",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-container": "#002760",
+                    "on-background": "#e5e2e1",
+                    "on-error": "#690005",
+                    "inverse-surface": "#e5e2e1",
+                    "on-primary-container": "#006970",
+                    "surface-variant": "#353534",
+                    "on-tertiary-container": "#5e5f5f",
+                    "on-secondary": "#002d6d",
+                    "surface-dim": "#131313",
+                    "secondary-fixed-dim": "#afc6ff",
+                    "background": "#131313",
+                    "on-secondary-fixed": "#001944",
+                    "inverse-primary": "#006970",
+                    "on-primary": "#00363a",
+                    "secondary": "#afc6ff",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-secondary-fixed-variant": "#00429a",
+                    "tertiary-fixed": "#e3e2e2",
+                    "on-surface-variant": "#b9cacb",
+                    "inverse-on-surface": "#313030",
+                    "error": "#ffb4ab",
+                    "on-primary-fixed-variant": "#004f54",
+                    "surface-container": "#201f1f",
+                    "surface": "#131313",
+                    "secondary-fixed": "#d9e2ff",
+                    "primary-fixed": "#7df4ff",
+                    "primary": "#dbfcff",
+                    "on-tertiary": "#2f3131",
+                    "surface-container-highest": "#353534"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "container-max-width": "1440px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Sora"],
+                    "headline-lg": ["Sora"],
+                    "headline-md": ["Sora"],
+                    "display-lg": ["Sora"],
+                    "label-caps": ["JetBrains Mono"],
+                    "data-point": ["JetBrains Mono"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "data-point": ["20px", {"lineHeight": "24px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/10 backdrop-blur-3xl border-b border-white/10 shadow-[0_0_15px_rgba(0,240,255,0.15)]">
+<div class="flex justify-between items-center px-6 md:px-margin-desktop h-12 max-w-container-max-width mx-auto">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-200 text-on-surface-variant hover:text-primary transition-all duration-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md tracking-tighter text-primary-container drop-shadow-[0_0_8px_rgba(0,240,255,0.6)]">VIVEK</h1>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<nav class="flex gap-6">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300" href="../zenith_home/code.html">Showroom</a>
+<a class="font-label-caps text-label-caps text-primary-container drop-shadow-[0_0_5px_rgba(0,240,255,0.8)] transition-all duration-300" href="../zenith_home/code.html">Performance</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300" href="../zenith_home/code.html">Garage</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-300" href="../zenith_home/code.html">Assistant</a>
+</nav>
+</div>
+<div class="flex items-center">
+<div class="w-8 h-8 rounded-full bg-surface-variant overflow-hidden border border-primary-container/30">
+<img alt="Profile" data-alt="A high-fidelity portrait of a professional modern driver in a futuristic sleek racing suit. The lighting is low-key with neon blue rim lighting highlighting the contours of the face and specialized helmet. The overall aesthetic is clean, cinematic, and technologically advanced, fitting a high-performance luxury automotive brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzYtca5uQw2EvTMkYABUed0IFLI4DtYCVGqAslPMM66plp--SISVKo6nxAoZP8vAv_S3uE4t4YfSDIiVlmKzaiS0QJ-adazqTkggXcjgM3GnIBOjVUucVLvEWhduSYsOvSj46-Hjq5X6EGLw_BAFH4ze1cBOKswhXvk0YbMRRBWtaCMDwFOkDv5jecbFL9tWoR7M_zIsE9tfLOzrHsVby6_LTnCpad7cXbdzBEqcqbWxbp-WNAWvSq_anhb8RBLiol-CGV_CeelZKY"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-12 pb-32">
+<!-- Hero Section -->
+<section class="relative h-[707px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Powertrain Hero" class="w-full h-full object-cover opacity-60" data-alt="A wide cinematic shot of a high-tech electric powertrain assembly in a dimly lit, futuristic laboratory. The scene features glowing neon cyan energy conduits and floating holographic data interfaces. The metallic surfaces reflect the cool blue ambient light, creating a deep-dive technical atmosphere that emphasizes precision engineering and 2035 automotive technology." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArD89t9e-r2N4cG2SNyoPdOpXL4-BawCauWYmvVWp0rxggX5OsJ9q1fBLN_ArqsDqYzlLb9LC2FtFse8jn7xt68E7XXO-_XAHgDD-oDntwZuhgXnRqp97jYSVOkHDnq8_7MyiE2RWqmTfRT9enJzjTeZEaTNN1NuuH9DvrpHwqzvm5YwK268AVTz1eYfYkUYmgPbEhaxGBLeRBDSoWuG04pQdKSrVMV0apoxXjOJmkn0wU1JA7MoxjSy_Xe7UsgGjblHbyWFqDv2y0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-transparent to-background"></div>
+</div>
+<div class="relative z-10 px-6 md:px-margin-desktop max-w-container-max-width mx-auto w-full">
+<div class="max-w-3xl">
+<div class="flex items-center gap-3 mb-6">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse shadow-[0_0_8px_rgba(0,240,255,1)]"></span>
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-widest">Next-Gen Propulsion</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-white mb-6 leading-tight">THE QUANTUM <br/><span class="text-primary-container text-glow">CORE</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-xl">
+                        Deep-dive into the Vivek G3 architecture. A 2035-spec solid-state powertrain redefining efficiency, thermal management, and raw kinetic delivery.
+                    </p>
+<div class="flex gap-4">
+<button class="px-8 py-4 glass-panel border border-primary-container/50 text-primary-container font-label-caps text-label-caps uppercase tracking-widest hover:bg-primary-container/10 transition-all active:scale-95 glow-cyan">
+                            Technical Specs
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="py-24 px-6 md:px-margin-desktop max-w-container-max-width mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<div class="glass-panel p-8 flex flex-col items-center text-center group">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2">Charging Rate</span>
+<div class="font-data-point text-data-point text-primary-container mb-1"><span id="stat-charge">0</span>%</div>
+<div class="w-full h-1 bg-white/5 mt-4 overflow-hidden rounded-full">
+<div class="h-full bg-primary-container animate-flow w-full opacity-50"></div>
+</div>
+<p class="text-[10px] font-label-caps text-outline mt-4 uppercase">1200V Architecture</p>
+</div>
+<div class="glass-panel p-8 flex flex-col items-center text-center group">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2">Drive Efficiency</span>
+<div class="font-data-point text-data-point text-primary-container mb-1"><span id="stat-efficiency">0</span> Wh/mi</div>
+<div class="w-full h-1 bg-white/5 mt-4 overflow-hidden rounded-full">
+<div class="h-full bg-secondary-container animate-flow w-full opacity-50"></div>
+</div>
+<p class="text-[10px] font-label-caps text-outline mt-4 uppercase">AI Optimized Flow</p>
+</div>
+<div class="glass-panel p-8 flex flex-col items-center text-center group">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2">Peak Torque</span>
+<div class="font-data-point text-data-point text-primary-container mb-1"><span id="stat-torque">0</span> Nm</div>
+<div class="w-full h-1 bg-white/5 mt-4 overflow-hidden rounded-full">
+<div class="h-full bg-primary-container animate-flow w-full opacity-50"></div>
+</div>
+<p class="text-[10px] font-label-caps text-outline mt-4 uppercase">Quad-Motor Vectoring</p>
+</div>
+<div class="glass-panel p-8 flex flex-col items-center text-center group">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2">Range Ext.</span>
+<div class="font-data-point text-data-point text-primary-container mb-1">+<span id="stat-solar">0</span> mi</div>
+<div class="w-full h-1 bg-white/5 mt-4 overflow-hidden rounded-full">
+<div class="h-full bg-secondary-container animate-flow w-full opacity-50"></div>
+</div>
+<p class="text-[10px] font-label-caps text-outline mt-4 uppercase">Solar Integration</p>
+</div>
+</div>
+</section>
+<!-- Battery Visualization Section (Bento Style) -->
+<section class="py-24 px-6 md:px-margin-desktop max-w-container-max-width mx-auto">
+<h3 class="font-headline-lg text-headline-lg text-white mb-12 border-l-4 border-primary-container pl-6">Solid-State Battery Matrix</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter h-auto md:h-[600px]">
+<div class="md:col-span-2 relative glass-panel overflow-hidden group">
+<div class="absolute inset-0 z-0">
+<img alt="Battery Tech" class="w-full h-full object-cover opacity-40 group-hover:scale-110 transition-transform duration-700" data-alt="A macro detail shot of a sophisticated 3D glass battery cell matrix with glowing cyan interior components. The lighting creates internal reflections within the glass casing, suggesting a high-tech energy storage system. The environment is dark and futuristic, emphasizing the translucent materiality and intricate internal wiring of next-generation power cells." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVB2qE9mMpQrkHLr-mL8uAeYF0bgMJ7Audt1ptyq1YndXTkOyRRJZa__3IKg8ScJ2yBeKlvlnLSdgD2YX4B1D20TYj3oEd0N-WZojCLPDtXvzObdgY5CSFat1jJ7pq3fDfJ3o5cNqUtrqxD91o1lSQZ9x-RbJF6_Eod7imh2XUcVLDxKZQZz6_HW3LcxROOzHjZj1FZ-MpwBzY1bHxmVBTp_UZAlz_Xf9kwMG_HJS7KPRkZPyx2lbCvZUK_6g015G8Rg9hMZ-OQZgO"/>
+</div>
+<div class="relative z-10 p-12 h-full flex flex-col justify-end">
+<div class="glass-panel p-6 max-w-md bg-black/40 border-l-2 border-primary-container">
+<h4 class="font-headline-md text-headline-md text-white mb-2">Graphene-Glass Casing</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                Our proprietary 3D matrix structure utilizes graphene-reinforced glass for superior thermal stability and 400% higher energy density than traditional lithium-ion.
+                            </p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-gutter">
+<div class="flex-1 glass-panel p-8 carbon-texture border-t border-primary-container/30">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-primary-container text-4xl">wb_sunny</span>
+<span class="font-label-caps text-label-caps text-primary-fixed-dim">SOLAR SYNC</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-white mb-2">Integrated Skin</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Photovoltaic nanotechnology embedded in the vehicle's paint provides up to 40 miles of additional range per day of sunlight.
+                        </p>
+</div>
+<div class="flex-1 glass-panel p-8 carbon-texture border-b border-secondary-container/30">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-secondary-container text-4xl">psychology</span>
+<span class="font-label-caps text-label-caps text-secondary-fixed-dim">AI OPTIMIZED</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-white mb-2">Neural Range</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Real-time atmospheric analysis and topography mapping adjust powertrain output every 10 milliseconds to maximize travel distance.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Regenerative Braking Detail -->
+<section class="py-24 bg-surface-container-lowest/50">
+<div class="px-6 md:px-margin-desktop max-w-container-max-width mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="flex-1 order-2 md:order-1">
+<div class="relative aspect-square max-w-md mx-auto">
+<!-- Circular HUD Gauge -->
+<div class="absolute inset-0 rounded-full border-2 border-white/5 flex items-center justify-center">
+<div class="w-[90%] h-[90%] rounded-full border border-primary-container/20 animate-pulse"></div>
+</div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="text-center">
+<span class="font-label-caps text-label-caps text-outline uppercase block mb-2">Energy Recovery</span>
+<span class="font-display-lg text-headline-lg text-primary-container text-glow">98.4<span class="text-sm">%</span></span>
+</div>
+</div>
+<!-- Decorative Conic Rings -->
+<div class="absolute inset-0 p-4">
+<div class="w-full h-full rounded-full border-[8px] border-transparent border-t-primary-container opacity-40 rotate-[45deg]"></div>
+</div>
+</div>
+</div>
+<div class="flex-1 order-1 md:order-2">
+<h3 class="font-headline-lg text-headline-lg text-white mb-6">Kinetic Recovery V2</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                        The Vivek braking system doesn't just stop; it harvests. Our next-gen regenerative architecture converts friction into power with near-perfect efficiency, allowing for true one-pedal driving that actively recharges your journey.
+                    </p>
+<ul class="space-y-4">
+<li class="flex items-center gap-4 group">
+<div class="w-10 h-10 glass-panel rounded-full flex items-center justify-center text-primary-container group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">500kW Peak Regeneration Capability</span>
+</li>
+<li class="flex items-center gap-4 group">
+<div class="w-10 h-10 glass-panel rounded-full flex items-center justify-center text-primary-container group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">settings_input_component</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Inductive Disc Coupling Technology</span>
+</li>
+<li class="flex items-center gap-4 group">
+<div class="w-10 h-10 glass-panel rounded-full flex items-center justify-center text-primary-container group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">timer</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Zero-Latency Neural Feedback Loop</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md rounded-full bg-surface-dim/40 backdrop-blur-2xl border border-white/5 shadow-[0_10px_40px_rgba(0,0,0,0.5)] z-50 flex justify-around items-center py-3 px-6">
+<a class="flex flex-col items-center justify-center text-outline hover:bg-white/5 rounded-full transition-all p-2" href="../zenith_home/code.html">
+<span class="material-symbols-outlined">directions_car</span>
+<span class="font-label-caps text-[10px] mt-1">Showroom</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary-container drop-shadow-[0_0_10px_rgba(0,240,255,0.5)] hover:bg-white/5 rounded-full transition-all p-2" href="../zenith_home/code.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">speed</span>
+<span class="font-label-caps text-[10px] mt-1">Performance</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline hover:bg-white/5 rounded-full transition-all p-2" href="../zenith_home/code.html">
+<span class="material-symbols-outlined">precision_manufacturing</span>
+<span class="font-label-caps text-[10px] mt-1">Garage</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline hover:bg-white/5 rounded-full transition-all p-2" href="../zenith_home/code.html">
+<span class="material-symbols-outlined">smart_toy</span>
+<span class="font-label-caps text-[10px] mt-1">Assistant</span>
+</a>
+</nav>
+<script>
+        // Simple animated counters
+        function animateCounter(id, target, suffix = '') {
+            let current = 0;
+            const element = document.getElementById(id);
+            const increment = target / 100;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.innerText = target;
+                    clearInterval(timer);
+                } else {
+                    element.innerText = Math.floor(current);
+                }
+            }, 20);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            // Trigger animations with slight delays
+            setTimeout(() => animateCounter('stat-charge', 350), 200);
+            setTimeout(() => animateCounter('stat-efficiency', 185), 400);
+            setTimeout(() => animateCounter('stat-torque', 1400), 600);
+            setTimeout(() => animateCounter('stat-solar', 42), 800);
+        });
+
+        // Interactive HUD movement
+        document.addEventListener('mousemove', (e) => {
+            const x = (e.clientX / window.innerWidth - 0.5) * 20;
+            const y = (e.clientY / window.innerHeight - 0.5) * 20;
+            // Target specific HUD elements for slight tilt
+            const panels = document.querySelectorAll('.glass-panel');
+            panels.forEach(panel => {
+                panel.style.transform = `perspective(1000px) rotateX(${-y*0.1}deg) rotateY(${x*0.1}deg)`;
+            });
+        });
+    </script>
+</body></html>

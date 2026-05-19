@@ -1,0 +1,409 @@
+/* ==========================================================================
+   Base Styles & Variables
+   ========================================================================== */
+   @import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Hanken+Grotesk:wght@400;500&family=JetBrains+Mono:wght@500;700&display=swap');
+   @import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL,GRAD,opsz@100..700,0..1,-50..200,24&display=swap');
+   
+   :root {
+       --bg-dark: #050505;
+       --surface: #131313;
+       --neon-cyan: #00dbe9;
+       --neon-blue: #548dff;
+       --text-primary: #e5e2e1;
+       --text-secondary: #849495;
+       --border-glass: rgba(255, 255, 255, 0.1);
+       --border-neon: rgba(0, 219, 233, 0.5);
+       
+       --font-heading: 'Sora', sans-serif;
+       --font-body: 'Hanken Grotesk', sans-serif;
+       --font-mono: 'JetBrains Mono', monospace;
+   }
+   
+   * {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+   }
+   
+   body {
+       background-color: var(--bg-dark);
+       color: var(--text-primary);
+       font-family: var(--font-body);
+       overflow-x: hidden;
+       /* Subtle carbon fibre like texture */
+       background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.02) 1px, transparent 0);
+       background-size: 8px 8px;
+   }
+   
+   a { text-decoration: none; color: inherit; }
+   ul { list-style: none; }
+   button { cursor: pointer; border: none; background: none; font-family: inherit; }
+   
+   .material-symbols-outlined {
+       font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+   }
+   
+   /* ==========================================================================
+      Typography
+      ========================================================================== */
+   h1, h2, h3, h4 { font-family: var(--font-heading); }
+   .text-neon { color: var(--neon-cyan); text-shadow: 0 0 10px rgba(0, 219, 233, 0.6); }
+   .text-glow { text-shadow: 0 0 8px rgba(255, 255, 255, 0.5); }
+   .label-caps { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; }
+   
+   /* ==========================================================================
+      UI Components (Glassmorphism & Neon)
+      ========================================================================== */
+   .glass-nav {
+       background: rgba(19, 19, 19, 0.4);
+       backdrop-filter: blur(20px);
+       -webkit-backdrop-filter: blur(20px);
+       border-bottom: 1px solid var(--border-glass);
+   }
+   
+   .glass-card {
+       background: rgba(255, 255, 255, 0.03);
+       backdrop-filter: blur(40px);
+       -webkit-backdrop-filter: blur(40px);
+       border: 1px solid var(--border-glass);
+       border-radius: 12px;
+       position: relative;
+       overflow: hidden;
+       transition: transform 0.3s ease, border-color 0.3s ease;
+   }
+   .glass-card:hover {
+       transform: translateY(-5px);
+       border-color: var(--border-neon);
+   }
+   
+   .btn-primary {
+       background: rgba(0, 219, 233, 0.1);
+       border: 1px solid var(--neon-cyan);
+       color: var(--neon-cyan);
+       padding: 0.75rem 1.5rem;
+       border-radius: 4px;
+       font-family: var(--font-mono);
+       text-transform: uppercase;
+       letter-spacing: 0.1em;
+       font-size: 0.85rem;
+       transition: all 0.3s ease;
+       box-shadow: 0 0 15px rgba(0, 219, 233, 0.2);
+   }
+   .btn-primary:hover {
+       background: var(--neon-cyan);
+       color: var(--bg-dark);
+       box-shadow: 0 0 25px rgba(0, 219, 233, 0.6);
+   }
+   
+   .btn-secondary {
+       border: 1px solid var(--border-glass);
+       color: var(--text-primary);
+       padding: 0.75rem 1.5rem;
+       border-radius: 4px;
+       font-family: var(--font-mono);
+       text-transform: uppercase;
+       letter-spacing: 0.1em;
+       font-size: 0.85rem;
+       transition: all 0.3s ease;
+   }
+   .btn-secondary:hover {
+       background: rgba(255,255,255,0.1);
+   }
+   
+   /* ==========================================================================
+      Layout & SPA Sections
+      ========================================================================== */
+   .container {
+       max-width: 1440px;
+       margin: 0 auto;
+       padding: 0 2rem;
+   }
+   
+   header {
+       position: fixed;
+       top: 0;
+       width: 100%;
+       z-index: 100;
+       height: 70px;
+       display: flex;
+       align-items: center;
+   }
+   header .container {
+       width: 100%;
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+   }
+   .logo {
+       font-family: var(--font-heading);
+       font-weight: 800;
+       font-size: 1.5rem;
+       letter-spacing: 2px;
+   }
+   nav ul {
+       display: flex;
+       gap: 2rem;
+   }
+   nav a {
+       font-family: var(--font-mono);
+       font-size: 0.85rem;
+       text-transform: uppercase;
+       letter-spacing: 0.05em;
+       color: var(--text-secondary);
+       transition: color 0.3s ease;
+   }
+   nav a:hover, nav a.active {
+       color: var(--neon-cyan);
+   }
+   
+   #app-root {
+       padding-top: 70px;
+       min-height: 100vh;
+   }
+   
+   .spa-section {
+       display: none;
+       animation: fadeIn 0.5s ease-out;
+   }
+   .spa-section.active {
+       display: block;
+   }
+   
+   @keyframes fadeIn {
+       from { opacity: 0; transform: translateY(10px); }
+       to { opacity: 1; transform: translateY(0); }
+   }
+   
+   /* ==========================================================================
+      Hero Section
+      ========================================================================== */
+   .hero {
+       height: 100vh;
+       position: relative;
+       display: flex;
+       align-items: center;
+       margin-top: -70px;
+   }
+   .hero-bg {
+       position: absolute;
+       inset: 0;
+       z-index: -1;
+   }
+   .hero-bg img {
+       width: 100%;
+       height: 100%;
+       object-fit: cover;
+       opacity: 0.6;
+   }
+   .hero-bg::after {
+       content: '';
+       position: absolute;
+       inset: 0;
+       background: linear-gradient(to top, var(--bg-dark) 5%, transparent 70%);
+   }
+   .hero-content {
+       max-width: 800px;
+   }
+   .hero h1 {
+       font-size: 5rem;
+       line-height: 1.1;
+       margin-bottom: 1.5rem;
+   }
+   .hero p {
+       font-size: 1.25rem;
+       color: var(--text-secondary);
+       margin-bottom: 2rem;
+       max-width: 600px;
+   }
+   .hero-actions {
+       display: flex;
+       gap: 1rem;
+   }
+   
+   /* ==========================================================================
+      Catalog Grid
+      ========================================================================== */
+   .section-header {
+       margin: 4rem 0 2rem;
+       text-align: center;
+   }
+   .section-header h2 {
+       font-size: 3rem;
+   }
+   .grid-3 {
+       display: grid;
+       grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+       gap: 2rem;
+       padding-bottom: 4rem;
+   }
+   
+   .car-card {
+       display: flex;
+       flex-direction: column;
+       height: 100%;
+       cursor: pointer;
+   }
+   .car-card-img {
+       width: 100%;
+       height: 250px;
+       overflow: hidden;
+       border-radius: 12px 12px 0 0;
+       position: relative;
+   }
+   .car-card-img img {
+       width: 100%;
+       height: 100%;
+       object-fit: cover;
+       transition: transform 0.5s ease;
+   }
+   .car-card:hover .car-card-img img {
+       transform: scale(1.05);
+   }
+   .car-card-content {
+       padding: 1.5rem;
+       flex-grow: 1;
+       display: flex;
+       flex-direction: column;
+   }
+   .car-card-title {
+       font-size: 1.5rem;
+       margin-bottom: 0.5rem;
+   }
+   .car-card-specs {
+       display: flex;
+       justify-content: space-between;
+       margin-top: auto;
+       padding-top: 1rem;
+       border-top: 1px solid var(--border-glass);
+   }
+   .spec-item {
+       display: flex;
+       flex-direction: column;
+   }
+   .spec-val { font-family: var(--font-mono); color: var(--neon-cyan); font-weight: 700; font-size: 1.1rem;}
+   
+   /* ==========================================================================
+      Car Details View
+      ========================================================================== */
+   .details-hero {
+       height: 60vh;
+       position: relative;
+       margin-top: -70px;
+       display: flex;
+       align-items: flex-end;
+       padding-bottom: 3rem;
+   }
+   .details-hero-bg {
+       position: absolute;
+       inset: 0;
+       z-index: -1;
+   }
+   .details-hero-bg img { width: 100%; height: 100%; object-fit: cover; opacity: 0.7; }
+   .details-hero-bg::after {
+       content: ''; position: absolute; inset: 0;
+       background: linear-gradient(to top, var(--bg-dark) 0%, transparent 60%);
+   }
+   .details-title h1 { font-size: 4rem; line-height: 1; }
+   .details-title p { color: var(--text-secondary); font-size: 1.2rem; max-width: 600px; margin-top: 1rem; }
+   
+   .details-grid {
+       display: grid;
+       grid-template-columns: 2fr 1fr;
+       gap: 2rem;
+       padding: 3rem 0;
+   }
+   @media (max-width: 900px) {
+       .details-grid { grid-template-columns: 1fr; }
+   }
+   
+   .specs-list {
+       display: grid;
+       grid-template-columns: 1fr 1fr;
+       gap: 1.5rem;
+   }
+   .spec-box {
+       padding: 1.5rem;
+       display: flex;
+       align-items: center;
+       gap: 1rem;
+   }
+   .spec-box .icon { font-size: 2rem; color: var(--neon-cyan); }
+   
+   .performance-analytics .bar-container {
+       margin-top: 1rem;
+   }
+   .bar-label { display: flex; justify-content: space-between; margin-bottom: 0.5rem; }
+   .bar-track { width: 100%; height: 6px; background: rgba(255,255,255,0.1); border-radius: 3px; overflow: hidden; }
+   .bar-fill { height: 100%; background: var(--neon-cyan); box-shadow: 0 0 10px var(--neon-cyan); border-radius: 3px; width: 0%; transition: width 1s ease-out; }
+   
+   /* ==========================================================================
+      Compare Feature
+      ========================================================================== */
+   .compare-container {
+       padding: 3rem 0;
+   }
+   .compare-selectors {
+       display: flex;
+       gap: 2rem;
+       margin-bottom: 3rem;
+   }
+   .select-style {
+       background: var(--surface);
+       color: var(--text-primary);
+       border: 1px solid var(--border-glass);
+       padding: 1rem;
+       width: 100%;
+       font-family: var(--font-mono);
+       border-radius: 4px;
+       outline: none;
+   }
+   .select-style:focus { border-color: var(--neon-cyan); }
+   
+   .compare-results {
+       display: grid;
+       grid-template-columns: 1fr 1fr;
+       gap: 2rem;
+   }
+   .compare-card {
+       text-align: center;
+       padding: 2rem;
+   }
+   .compare-card img {
+       width: 100%;
+       height: 250px;
+       object-fit: cover;
+       border-radius: 8px;
+       margin-bottom: 1.5rem;
+   }
+   .compare-table {
+       width: 100%;
+       text-align: left;
+       margin-top: 2rem;
+   }
+   .compare-table div {
+       display: flex;
+       justify-content: space-between;
+       padding: 1rem 0;
+       border-bottom: 1px solid var(--border-glass);
+   }
+   
+   /* ==========================================================================
+      Footer
+      ========================================================================== */
+   footer {
+       border-top: 1px solid var(--border-glass);
+       padding: 2rem 0;
+       text-align: center;
+       color: var(--text-secondary);
+       font-family: var(--font-mono);
+       font-size: 0.85rem;
+       margin-top: 4rem;
+   }
+   
+   /* Mobile Navigation Toggle */
+   .mobile-toggle { display: none; }
+   @media (max-width: 768px) {
+       .hero h1 { font-size: 3rem; }
+       nav ul { display: none; }
+       .mobile-toggle { display: block; color: var(--neon-cyan); font-size: 2rem; }
+   }

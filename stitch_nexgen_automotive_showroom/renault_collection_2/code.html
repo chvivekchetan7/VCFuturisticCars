@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VIVEK | Renault Collection 2035</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Hanken+Grotesk:wght@400;500&amp;family=JetBrains+Mono:wght@500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(40px);
+            border: 0.5px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, transparent 100%);
+            pointer-events: none;
+        }
+        .neon-glow {
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.6);
+        }
+        .chrome-border {
+            border: 1px solid rgba(185, 202, 203, 0.3);
+        }
+        .carbon-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.02) 1px, transparent 0);
+            background-size: 4px 4px;
+        }
+        body {
+            background-color: #050505;
+            color: #e5e2e1;
+            font-family: 'Hanken Grotesk', sans-serif;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#006970",
+                        "secondary-fixed": "#d9e2ff",
+                        "error-container": "#93000a",
+                        "primary": "#dbfcff",
+                        "outline-variant": "#3b494b",
+                        "on-secondary-fixed-variant": "#00429a",
+                        "inverse-on-surface": "#313030",
+                        "on-secondary-container": "#002760",
+                        "on-primary-container": "#006970",
+                        "background": "#131313",
+                        "surface-container-lowest": "#0e0e0e",
+                        "primary-fixed": "#7df4ff",
+                        "tertiary-container": "#d9d9d9",
+                        "secondary": "#afc6ff",
+                        "on-surface": "#e5e2e1",
+                        "secondary-container": "#548dff",
+                        "outline": "#849495",
+                        "surface-dim": "#131313",
+                        "on-background": "#e5e2e1",
+                        "on-primary": "#00363a",
+                        "on-surface-variant": "#b9cacb",
+                        "surface-variant": "#353534",
+                        "on-tertiary": "#2f3131",
+                        "surface-container-low": "#1c1b1b",
+                        "secondary-fixed-dim": "#afc6ff",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-primary-fixed": "#002022",
+                        "primary-container": "#00f0ff",
+                        "surface": "#131313",
+                        "inverse-surface": "#e5e2e1",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-primary-fixed-variant": "#004f54",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed-dim": "#00dbe9",
+                        "on-secondary-fixed": "#001944",
+                        "error": "#ffb4ab",
+                        "on-tertiary-container": "#5e5f5f",
+                        "surface-container": "#201f1f",
+                        "surface-bright": "#3a3939",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "tertiary-fixed": "#e3e2e2",
+                        "tertiary": "#f6f5f5",
+                        "surface-container-highest": "#353534",
+                        "surface-tint": "#00dbe9",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary": "#002d6d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "container-max-width": "1440px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["JetBrains Mono"],
+                        "headline-lg-mobile": ["Sora"],
+                        "display-lg": ["Sora"],
+                        "data-point": ["JetBrains Mono"],
+                        "headline-md": ["Sora"],
+                        "headline-lg": ["Sora"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "data-point": ["20px", {"lineHeight": "24px", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface overflow-x-hidden carbon-pattern">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/10 backdrop-blur-3xl border-b border-white/10 shadow-[0_0_15px_rgba(0,240,255,0.15)]">
+<div class="flex justify-between items-center px-4 h-12 max-w-container-max-width mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container cursor-pointer">menu</span>
+<span class="font-headline-md text-headline-md tracking-tighter text-primary-container drop-shadow-[0_0_8px_rgba(0,240,255,0.6)]">VIVEK</span>
+</div>
+<div class="w-8 h-8 rounded-full border border-primary-container/30 overflow-hidden">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="A hyper-realistic studio portrait of a sophisticated young professional male with a sharp, tech-forward aesthetic. The lighting is dramatic, high-contrast film noir style with a subtle cyan rim light reflecting the brand's futuristic luxury palette. He is wearing a minimalist black tactical suit, looking directly at the camera with a visionary expression in an automotive design studio setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0yjr8JXQjUVFaR2OGNepvIJz-qVjJmbjxdeZMIr-aLeHz7dmcTWAo557P2Jsn5kjjOgpmJ3U6-uAgimHB4Et1y87aC9Oz97FimWBUV_mCAHnNLADbWY2I3kAfVSFWg4_ME0GYzBYmc79Ej7xcml2zY1JcVuWXVuC2UjcKLhzI59XQJgA3Ho3hp_S6Dd-xVn24Rhd7ajtzCjfoD69Ftq238r2CfIEVpp5t3qYO9iItcUE-BEXeDvR5NX_Zx2h-YlCimdR7J73IF6yW"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-4 max-w-md mx-auto">
+<!-- Hero Section -->
+<section class="mb-12">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-white leading-tight mb-2">
+                HERITAGE <br/> <span class="text-primary-container neon-glow">&amp; FUTURE</span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[90%]">
+                Explore the 2035 Renault Collection. From urban electric agility to rugged continental dominance, redefined with Vivek precision.
+            </p>
+</section>
+<!-- Filter Chips -->
+<div class="flex gap-3 overflow-x-auto pb-8 no-scrollbar">
+<button class="whitespace-nowrap px-6 py-2 rounded-lg bg-primary-container/20 border border-primary-container text-primary-container font-label-caps text-label-caps">ALL MODELS</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-lg bg-white/5 border border-white/10 text-on-surface-variant font-label-caps text-label-caps transition-all hover:bg-white/10">ELECTRIC</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-lg bg-white/5 border border-white/10 text-on-surface-variant font-label-caps text-label-caps transition-all hover:bg-white/10">SUV/CROSSOVER</button>
+</div>
+<!-- Car Collection Gallery -->
+<div class="space-y-8">
+<!-- Featured: Scenic E-Tech -->
+<div class="glass-card rounded-xl group relative h-[400px] flex items-end">
+<img class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700" data-alt="A sleek, iridescent metallic cyan Renault Scenic E-Tech driving through a futuristic neon-lit city at night. The car's LED headlights slash through the dark, reflecting off wet pavement and polished glass skyscrapers. The atmosphere is cinematic, featuring cold blue and electric cyan tones with high-speed motion blur and a premium, ultra-modern automotive aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjImHBEUGXrW3f-ykE-fVN0saBHu1ugtxCysjVoDMZUELWazKmth4RXBnPtlSDeXa-ZWZuLPd_peKgE1GoTFjKCitBpP0pa84jeUr0XBS6KG-5rw_hgsio-b-KVd8HwpA-VFkMMzC3wYbrrm0ECMfRrIIGxs3fYbpl8QINMeK7w19YMEC9OsPsF8mN1pR1owtF-9xGwHtbPNJCyF0M-DveiRxqg-RaPhJkdgZhk8ByeoC_zxVQ431H8ZgSV84TEk-F9SDCgiTcvDml"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent"></div>
+<div class="relative p-6 w-full">
+<span class="font-label-caps text-[10px] text-primary-container border-l-2 border-primary-container pl-2 mb-2 block">EV PERFORMANCE</span>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-white leading-none mb-4">SCENIC E-TECH</h3>
+<div class="flex gap-8 mb-6">
+<div>
+<p class="font-label-caps text-[10px] text-outline">RANGE</p>
+<p class="font-data-point text-data-point text-primary-container">625 KM</p>
+</div>
+<div>
+<p class="font-label-caps text-[10px] text-outline">ACCEL</p>
+<p class="font-data-point text-data-point text-primary-container">7.1S</p>
+</div>
+</div>
+<button class="w-full py-3 chrome-border rounded-lg font-label-caps text-label-caps text-white flex items-center justify-center gap-2 group-hover:border-primary-container transition-colors">
+                        CONFIGURE <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Duster Card -->
+<div class="glass-card rounded-xl h-[280px] relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:scale-110 transition-transform duration-1000" data-alt="A rugged Renault Duster in a dark matte gold finish tackling a foggy, alpine pine forest terrain during twilight. The headlights are glowing bright white against the misty mountain backdrop. The mood is adventurous and powerful, with deep shadows, cold atmospheric fog, and sharp metallic highlights on the vehicle's bodywork." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdYHruLMvTrkdKGMTy5lp4GFIPQiji47ItEaLkNK0thkMwrEe3kedklPP7Sb_52r2jKlui7SSCRaWs2pK9bdgloLM7tu9r3REN9Ww9DUHSzkrmLTZNvUNxkBVsGXJ7Okhp63ZcaSVf4hYnMS4mCR5fpUi-v088AQ-8zyyDO3VD-mrtiplywbURZu1gwBNZJHiHjV0Dmx2umbXzcA9unZw5R76wfqKxvZOTir_cH7WmqhAiCckf0LzE3I_GgkPC4QHK6hXLWlR2zZOr"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<span class="font-label-caps text-[10px] text-secondary mb-1 block">4X4 DOMINANCE</span>
+<h3 class="font-headline-md text-headline-md text-white mb-4">DUSTER</h3>
+<button class="px-6 py-2 bg-white/5 border border-white/10 rounded font-label-caps text-[10px] text-white hover:bg-white/20 transition-all">VIEW SPECS</button>
+</div>
+</div>
+<!-- KWID - Focal Point -->
+<div class="glass-card rounded-xl p-6 relative">
+<div class="mb-4">
+<span class="font-label-caps text-[10px] text-primary-container border-l-2 border-primary-container pl-2 mb-1 block">URBAN EXPLORER</span>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-white">RENAULT <span class="neon-glow">KWID</span></h3>
+</div>
+<div class="relative w-full h-48 mb-6 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover" data-alt="A vibrant, neon-orange Renault Kwid parked in the heart of a bustling futuristic megalopolis at night. Glowing digital billboards and holographic advertisements reflect off the car's compact, muscular surfaces. The shot is high-angle and cinematic, emphasizing the car's nimble urban design amidst a complex, layered cyberpunk city background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgBL9BgaLlLcmcmNH644c9OPsx9VxyJwgfMl6ddmx05c1KI08iMmvyB3clOaLuk2w3UcKKBaaKUE4cjKczgYq6bngn3O-aWLVf6a_5NSe_0AN6KVuMuxAlXYaR97Q329GFeoj-kJryGp_9b-8PV132Q9NAw8-MJa0rseCni8zu-2FB24lkE9omW8lpxUgaxiXUZ1tAPMtemlJqL-kKm44vX_8-08LiKDnVP1EoNaGqn424xMNfq-bL54jeLreR91ut866PmwHrNtQ9"/>
+<div class="absolute inset-0 bg-primary-container/10 mix-blend-overlay"></div>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-6">
+<div class="bg-white/5 p-4 rounded border border-white/5">
+<p class="font-label-caps text-[10px] text-outline">RANGE</p>
+<p class="font-data-point text-data-point text-white">400 KM</p>
+</div>
+<div class="bg-white/5 p-4 rounded border border-white/5">
+<p class="font-label-caps text-[10px] text-outline">TOP SPEED</p>
+<p class="font-data-point text-data-point text-white">150 KM/H</p>
+</div>
+</div>
+<button class="w-full py-4 bg-primary-container text-on-primary-container font-headline-md text-sm rounded shadow-[0_0_20px_rgba(0,240,255,0.4)] active:scale-95 transition-all">VIEW DETAILS</button>
+</div>
+<!-- Secondary Models Grid -->
+<div class="grid grid-cols-2 gap-4">
+<div class="glass-card rounded-xl p-4 flex flex-col items-center text-center">
+<div class="w-full h-24 mb-4 overflow-hidden rounded">
+<img class="w-full h-full object-cover" data-alt="A sleek black Renault Kiger SUV in a minimalist studio environment with vertical light tubes reflecting on its polished exterior. High-key modernism, sharp lines, and deep black reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTcPPKd0xc1uqsBt_1c_bzJv3e267iJ0NRQGTFBqEGLgyZ8uQ2cF6Xo-FvR4HAejBbU7Y0f7xdHeEpsXrocDfalI7U8kWSICATW99g-jCCGs7V-fddgLNlohXS2WEREy1ZQb3w38mVxUTzjLy49EXoj4spSe06hdO5VR8ZKXHvjr12HQKjOhMI2eT8kjuwJBPv-_mQwVLfKh4nSRTi-3UovQS_CcFun-WmWMquxgezGXjumLQVTKZe6aOHTgL4dGlPq-h7TIPwt1hK"/>
+</div>
+<h4 class="font-headline-md text-sm text-white">KIGER</h4>
+<p class="font-label-caps text-[8px] text-outline mb-2">COMPACT SUV</p>
+</div>
+<div class="glass-card rounded-xl p-4 flex flex-col items-center text-center">
+<div class="w-full h-24 mb-4 overflow-hidden rounded">
+<img class="w-full h-full object-cover" data-alt="A silver metallic Renault Triber parked in a spacious glass-walled hangar at sunrise. The soft morning light highlights the vehicle's versatile shape. Luxurious and clean architectural photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2_GWi6xINNx8u9CCMOJ6QWsCNvYze1r8EtZsrukD2uc8ZwOPNfpoiX16wSzbbIaCjq5m2s9EP7ytwdLQiwvVGHrXnXkjRu5Z-m7gunYPHbgTFuRIxbVSg5P993-WzsnALS_H7n3AeIXxuOIN5EGWhHrJRE3liSZdl61GXUGG0m-3v1BU9OxxEojpajVTYd6sENB_o8QpZnZm0jG4lQ-oEF-adgnDuJLfeSnze8du6MLmTHi0R9P519oLYcfHQYDvEAlihgl2i_q9_"/>
+</div>
+<h4 class="font-headline-md text-sm text-white">TRIBER</h4>
+<p class="font-label-caps text-[8px] text-outline mb-2">7 SEATER</p>
+</div>
+</div>
+<!-- Global Specs HUD -->
+<section class="py-12 flex flex-col gap-10 items-center border-t border-white/5 mt-8">
+<div class="text-center group">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-2 drop-shadow-[0_0_8px_rgba(0,240,255,0.5)]">ev_station</span>
+<h4 class="font-display-lg text-4xl text-white">100%</h4>
+<p class="font-label-caps text-[10px] text-outline tracking-widest">EV OPTION AVAILABLE</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-secondary text-4xl mb-2">verified_user</span>
+<h4 class="font-display-lg text-4xl text-white">5 STAR</h4>
+<p class="font-label-caps text-[10px] text-outline tracking-widest">SAFETY RATING</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-2">support_agent</span>
+<h4 class="font-display-lg text-4xl text-white">24/7</h4>
+<p class="font-label-caps text-[10px] text-outline tracking-widest">VIVEK CONCIERGE</p>
+</div>
+</section>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[92%] max-w-md z-50">
+<div class="bg-surface-dim/40 backdrop-blur-2xl rounded-full border border-white/5 shadow-[0_10px_40px_rgba(0,0,0,0.5)] flex justify-around items-center py-3 px-6">
+<div class="flex flex-col items-center justify-center text-primary-container drop-shadow-[0_0_10px_rgba(0,240,255,0.5)] cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+<span class="font-label-caps text-[8px] mt-1">Showroom</span>
+</div>
+<div class="flex flex-col items-center justify-center text-outline hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined">speed</span>
+<span class="font-label-caps text-[8px] mt-1">Performance</span>
+</div>
+<div class="flex flex-col items-center justify-center text-outline hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined">precision_manufacturing</span>
+<span class="font-label-caps text-[8px] mt-1">Garage</span>
+</div>
+<div class="flex flex-col items-center justify-center text-outline hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined">smart_toy</span>
+<span class="font-label-caps text-[8px] mt-1">Assistant</span>
+</div>
+</div>
+</nav>
+<script>
+        // Micro-interactions
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('touchstart', () => {
+                btn.style.transform = 'scale(0.96)';
+            });
+            btn.addEventListener('touchend', () => {
+                btn.style.transform = 'scale(1)';
+            });
+        });
+
+        // Atmospheric parallax light effect
+        document.addEventListener('mousemove', (e) => {
+            const moveX = (e.clientX - window.innerWidth / 2) / 50;
+            const moveY = (e.clientY - window.innerHeight / 2) / 50;
+            document.querySelectorAll('.glass-card').forEach(card => {
+                card.style.transform = `translate(${moveX}px, ${moveY}px)`;
+            });
+        });
+    </script>
+</body></html>
